@@ -1,0 +1,6 @@
+{
+  "name": "TAJ LINE / تاج لاين",
+  "description": "متجر تاج لاين - أزياء ومستلزمات منزلية فاخرة بوحي من تجربة شين SHEIN بأعلى جودة مع دعم الطلب عبر واتساب والتحويل متعدد العملات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
